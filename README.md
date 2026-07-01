@@ -1,0 +1,12 @@
+## 🛠️ Built With
+
+* **Microsoft Excel** (Excel Binary Workbook `*.xlsb`)
+* **VBA (Visual Basic for Applications)**
+
+## 📦 Installation & Setup
+
+1. Clone or download this repository.
+2. Open the `.xlsb` file in Microsoft Excel. 
+   *(Note: The binary format ensures faster macro execution and smaller file sizes!)*
+3. Ensure that Macros are enabled (`File > Options > Trust Center > Trust Center Settings > Macro Settings > Enable VBA macros`).
+4. Use the custom interface buttons to trigger the screenshot or PDF export utilities.
