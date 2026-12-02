@@ -14,12 +14,12 @@ Simplify daily cash monitoring.
 
 Improve the efficiency of finance department operations.
 
-## 🛠️ Built With
+## Built With
 
 * **Microsoft Excel** (Excel Binary Workbook `*.xlsb`)
 * **VBA (Visual Basic for Applications)**
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 1. Clone or download this repository.
 2. Open the `.xlsb` file in Microsoft Excel. 
