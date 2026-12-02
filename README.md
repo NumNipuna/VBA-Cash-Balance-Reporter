@@ -1,5 +1,3 @@
-# Cash Balance Automation System
-
 ## Project Overview
 
 An Excel-based Cash Balance Automation System designed to simplify daily cash balance monitoring and improve the accuracy and efficiency of financial record management.
@@ -8,52 +6,13 @@ The system uses Microsoft Excel formulas, VBA macros, and structured Excel Table
 
 ## Objectives
 
-- Automate daily cash balance calculations.
-- Reduce manual calculation errors.
-- Simplify daily cash monitoring.
-- Improve the efficiency of finance department operations.
+Automate daily cash balance calculations.
 
-## Technologies Used
+Reduce manual calculation errors.
 
-- Microsoft Excel
-- Excel VBA (Macros)
-- Excel Formulas
-- Excel Tables
+Simplify daily cash monitoring.
 
-## Key Features
-
-- Manual transaction data entry.
-- Automated cash balance calculations.
-- Structured financial data management.
-- Daily cash balance monitoring.
-
-## System Screenshots
-
-_Add screenshots of the demonstration system here._
-
-## Project Structure
-
-- `Workbook/` – Demonstration Excel workbook.
-- `VBA/` – Exported VBA modules.
-- `Sample_Data/` – Dummy financial transaction data.
-- `Documentation/` – System documentation.
-- `Screenshots/` – Application screenshots.
-
-## Usage
-
-1. Download the demonstration workbook.
-2. Open it using Microsoft Excel.
-3. Enable macros only if you trust the demonstration file.
-4. Enter sample transaction data.
-5. Review the calculated daily cash balance.
-
-## Data Privacy
-
-This repository contains demonstration data only. No actual company financial records are included.
-
-## Disclaimer
-
-This project is intended for educational and portfolio demonstration purposes.
+Improve the efficiency of finance department operations.
 
 ## 🛠️ Built With
 
